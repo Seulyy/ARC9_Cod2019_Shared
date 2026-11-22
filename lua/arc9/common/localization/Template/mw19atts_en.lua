@@ -1917,9 +1917,9 @@ L["cod2019_mk2_stock_light.printname"] = "MK2 Ultralight Hollow"
 
 //////////////////// Kar98k
 /////////////// Optics
-L["cod2019_kar98k_scop.printname"] = ARC9:GetPhrase("cod2019_optic_scope_mike14.printname") or "Sniper Scope"
-L["cod2019_kar98k_scop.compactname"] = ARC9:GetPhrase("cod2019_optic_scope_mike14.compactname") or "Sniper"
-L["cod2019_kar98k_scop.description"] = ARC9:GetPhrase("cod2019_optic_scope_mike14.description") or "High power <color=100,255,100>4.4x</color> scope for long range encounters. <color=255,100,100>Optic glint visible to enemies.</color>"
+L["cod2019_kar98k_scope.printname"] = ARC9:GetPhrase("cod2019_optic_scope_mike14.printname") or "Sniper Scope"
+L["cod2019_kar98k_scope.compactname"] = ARC9:GetPhrase("cod2019_optic_scope_mike14.compactname") or "Sniper"
+L["cod2019_kar98k_scope.description"] = ARC9:GetPhrase("cod2019_optic_scope_mike14.description") or "High power <color=100,255,100>4.4x</color> scope for long range encounters. <color=255,100,100>Optic glint visible to enemies.</color>"
 
 /////////////// Barrels
 L["cod2019_kar98k_barrel_medium.printname"] = "Singuard Custom 25.1\""

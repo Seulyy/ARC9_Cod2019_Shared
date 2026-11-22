@@ -683,10 +683,11 @@ ATT.RTScopeMagnification = 4.4
 ATT.RTScopeAdjustable = false
 ATT.ScopeScreenRatio = 700/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/overlays/mosin_crosshair.png", "mips smooth")
-ATT.RTScopeReticleScale = 1.18
+ATT.RTScopeReticleScale = 1.4
 ATT.RTScopeShadowIntensity = 6
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
+ATT.RTScopeNew_ShadowScale = 0.9 -- shadows scale, make it be slightly visible on edges
 
 if !warzonestats then -- Regular Stats
     ATT.AimDownSightsTimeAdd = 0.25
@@ -696,7 +697,7 @@ else -- Warzone Stats
     ATT.AimDownSightsTimeAdd = 0.051
 end
 
-ARC9.LoadAttachment(ATT, "cod2019_kar98k_scop")
+ARC9.LoadAttachment(ATT, "cod2019_kar98k_scope")
 ---------------------------------------------------------------------------------------
 ATT = {}
 
@@ -1303,10 +1304,11 @@ ATT.RTScopeMagnification = 4
 ATT.RTScopeRes = 256
 ATT.ScopeScreenRatio = 575/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/overlays/spr208_crosshair")
-ATT.RTScopeReticleScale = 0.9
+ATT.RTScopeReticleScale = 1
 ATT.RTScopeShadowIntensity = 6
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
+ATT.RTScopeNew_ShadowScale = 0.9 -- shadows scale, make it be slightly visible on edges
 
 if !warzonestats then -- Regular Stats
     ATT.AimDownSightsTimeAdd = 0.1
@@ -1373,10 +1375,11 @@ ATT.RTScopeMagnificationMax = 6.1
 ATT.RTScopeRes = 256
 ATT.ScopeScreenRatio = 575/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/overlays/spr208_crosshair")
-ATT.RTScopeReticleScale = 0.9
+ATT.RTScopeReticleScale = 1
 ATT.RTScopeShadowIntensity = 6
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
+ATT.RTScopeNew_ShadowScale = 0.9 -- shadows scale, make it be slightly visible on edges
 
 if !warzonestats then -- Regular Stats
     ATT.AimDownSightsTimeAdd = 0.1

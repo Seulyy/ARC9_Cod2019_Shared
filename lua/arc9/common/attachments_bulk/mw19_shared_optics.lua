@@ -768,7 +768,7 @@ ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
 ATT.RTScopeNew_ReticleBlackBox = true
 -- ATT.RTScopeReticleScale = 0.5 -- reticle scale
-ATT.RTScopeNew_ShadowScale = 0.65 -- shadows scale, make it be slightly visible on edges
+ATT.RTScopeNew_ShadowScale = 0.675 -- shadows scale, make it be slightly visible on edges
 
 ATT.RTCollimator = true
 
@@ -1214,6 +1214,7 @@ ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
 ATT.RTScopeNoBlur = true
 ATT.RTScopeNew_ReticleBlackBox = true
+ATT.RTScopeNew_ShadowScale = 0.7 -- shadows scale, make it be slightly visible on edges
 
 --ATT.ScopeScreenRatio = 525/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/reticles2/rt/reticle_acog_default.png", "mips smooth")
@@ -1313,6 +1314,7 @@ ATT.RTScopeReticleScale = 1
 ATT.RTScopeShadowIntensity = 6
 ATT.RTScopeColorable = false
 ATT.RTScopeNew_ReticleBlackBox = true
+ATT.RTScopeNew_ShadowScale = 0.8 -- shadows scale, make it be slightly visible on edges
 
 --ATT.ScopeScreenRatio = 525/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/reticles2/rt/reticle_hybrid_default.png", "mips smooth")
@@ -1414,6 +1416,7 @@ ATT.RTScopeReticleScale = 1
 ATT.RTScopeShadowIntensity = 6
 ATT.RTScopeColorable = false
 ATT.RTScopeNew_ReticleBlackBox = true
+ATT.RTScopeNew_ShadowScale = 0.75 -- shadows scale, make it be slightly visible on edges
 
 ATT.ScopeScreenRatio = 525/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/reticles2/rt/reticle_hybrid_default_nvg.png", "mips smooth")
@@ -1548,6 +1551,7 @@ ATT.RTScopeReticleScale = 1.1
 ATT.RTScopeShadowIntensity = 6
 ATT.RTScopeColorable = false
 ATT.RTScopeNew_ReticleBlackBox = true
+ATT.RTScopeNew_ShadowScale = 0.75 -- shadows scale, make it be slightly visible on edges
 
 if !warzonestats then -- Regular Stats
     ATT.AimDownSightsTimeAdd = 0.11
@@ -1695,7 +1699,7 @@ ATT.RTScopeShadowIntensity = 6
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
 ATT.RTScopeNew_ReticleBlackBox = true
-ATT.RTScopeNew_ShadowScale = 0.65 -- shadows scale, make it be slightly visible on edges
+ATT.RTScopeNew_ShadowScale = 0.7 -- shadows scale, make it be slightly visible on edges
 
 --ATT.ScopeScreenRatio = 600/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/reticles2/rt/reticle_acog_default.png", "mips smooth")
@@ -1771,7 +1775,7 @@ ATT.RTScopeShadowIntensity = 6.5
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
 ATT.RTScopeNew_ReticleBlackBox = true
-ATT.RTScopeNew_ShadowScale = 0.65 -- shadows scale, make it be slightly visible on edges
+ATT.RTScopeNew_ShadowScale = 0.75 -- shadows scale, make it be slightly visible on edges
 
 --ATT.ScopeScreenRatio = 600/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/reticles2/rt/reticle_thermal_default.png", "mips smooth")
@@ -1886,7 +1890,7 @@ ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
 ATT.RTScopeMotionBlur = true
 ATT.RTScopeNew_ReticleBlackBox = true
-ATT.RTScopeNew_ShadowScale = 0.65 -- shadows scale, make it be slightly visible on edges
+ATT.RTScopeNew_ShadowScale = 0.8 -- shadows scale, make it be slightly visible on edges
 
 --ATT.ScopeScreenRatio = 600/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/reticles2/rt/reticle_thermal_default2.png", "mips smooth")
@@ -2083,7 +2087,7 @@ ATT.RTScopeShadowIntensity = 6
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
 ATT.RTScopeNew_ReticleBlackBox = true
-ATT.RTScopeNew_ShadowScale = 0.65 -- shadows scale, make it be slightly visible on edges
+ATT.RTScopeNew_ShadowScale = 0.7 -- shadows scale, make it be slightly visible on edges
 
 -- ATT.RTScopeReticle = Material("hud/arc9_cod2019/reticles2/rt/reticle_bravo4.png")
 
